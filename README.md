@@ -132,9 +132,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devsarthak2005&theme=tokyo-night&bg_color=ffffff&hide_border=true&area=true&color=A78BFA&line=7C3AED&point=C084FC&area_color=F3E8FF&title_color=A78BFA&custom_title=Sarthak's%20Contribution%20Graph" width="100%" />
+<img src="https://ghchart.rshah.org/7C3AED/devsarthak2005" width="100%" alt="Contribution Graph" />
 
 </div>
+
+---
 
 ---
 
